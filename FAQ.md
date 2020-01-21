@@ -1,5 +1,6 @@
 云端仓库无法使用怎么办？
-我们的云端仓库地址是https://github.com/DUpdateSystem/UpgradeAll-rules/，请在设置检查网址是否正确，如果不正确，请更正并重启软件，如果还是不能使用，请反馈给我们。
+我们的云端仓库地址是https://github.com/DUpdateSystem/UpgradeAll-rules/
+请在设置检查网址是否正确，如果不正确，请更正并重启软件，如果还是不能使用，请反馈给我们。
 
 如何快捷进入项目主页？
 
