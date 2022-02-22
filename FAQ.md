@@ -1,15 +1,19 @@
-云端仓库无法使用怎么办？
-我们的云端仓库地址是https://github.com/DUpdateSystem/UpgradeAll-rules/
-请在设置检查网址是否正确，如果不正确，请更正并重启软件，如果还是不能使用，请反馈给我们。
+## Cloud-based repository network error
 
-如何快捷进入项目主页？
+Check if the cloud repository address is correct. Currently we support three URLs, please choose your own. We recommend using the `jsdelivr CDN` source.
 
-点击卡片左下方网址跳转主页（打开浏览器）
+1. [Coding (For China Mainland)](https://dupdatesystem.coding.net/p/UpgradeAll-rules/d/UpgradeAll-rules/git/raw/master/rules/rules.json)
+2. [Jsdelivr CDN (Recommanded for areas which cant access Github well)](https://cdn.jsdelivr.net/gh/DUpdateSystem/UpgradeAll-rules@master/rules/rules.json)
+3. [GitHub](https://raw.githubusercontent.com/DUpdateSystem/UpgradeAll-rules/master/rules/rules.json)
 
-如何更换侧滑顶部的背景图片？
+## Quick access to project or app home page
 
-打开侧滑，点击上方蓝色方块，选择一张你想设为背景的图片，就可以了。
+Click on the URL below the updated data to jump to it.
 
-怎样查看下载进度？
+## View check updates progress
 
-打开通知栏，即可看见进度。如没有，可能是禁用了通知权限，在设置中打开即可。
+Open the notification bar and you can see the progress. If not, you may have disabled the notification permission, just turn it on in the settings.
+
+## View download progress
+
+Open the notification bar and you can see the progress. If not, you may have disabled the notification permission, just turn it on in the settings.
